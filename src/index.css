@@ -1,0 +1,77 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-navy-950: #060f1c;
+  --color-navy-900: #0a1a2f;
+  --color-navy-800: #0f2440;
+  --color-navy-700: #163058;
+  --color-ivory-50: #fdfcfa;
+  --color-ivory-100: #f8f5ef;
+  --color-ivory-200: #f0ebe2;
+  --color-ivory-300: #e6dfd3;
+  --color-gold-50: #faf6eb;
+  --color-gold-100: #f0e6c8;
+  --color-gold-200: #e2d4a0;
+  --color-gold-300: #d4bc78;
+  --color-gold-400: #c5a84a;
+  --color-gold-500: #b8962e;
+  --color-gold-600: #9a7b24;
+  --color-ink: #0c1a2e;
+  --color-ink-muted: #5c6578;
+  --font-display: 'Bodoni Moda', 'Georgia', serif;
+  --font-body: 'Karla', system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+    text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-ivory-50 text-ink antialiased;
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.65;
+  }
+
+  ::selection {
+    @apply bg-gold-300/40 text-ink;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: var(--font-display);
+  }
+
+  .section-light {
+    @apply bg-ivory-50 text-ink;
+  }
+
+  .section-dark {
+    @apply bg-navy-900 text-ivory-100;
+  }
+
+  .section-padding {
+    @apply px-5 py-16 sm:px-8 sm:py-20 lg:px-12 lg:py-24;
+  }
+
+  .gold-line {
+    @apply h-px w-12 bg-gold-500;
+  }
+
+  .image-mat {
+    @apply bg-ivory-50 p-2 shadow-[0_12px_40px_rgba(10,26,47,0.12)];
+  }
+
+  .hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+}
