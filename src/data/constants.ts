@@ -49,9 +49,9 @@ export const CONTACTS = [
 ] as const
 
 export const WHY_CHOOSE_US = [
-  'Premium Gold Jewellery',
-  'Trusted Service',
-  'Professional Support',
+  'Premium Customize Jewelry Manufacturer',
+  'Time to Time Delivery',
+  'Proper Order Understanding',
   'Quick Response',
   'Quality Assurance',
   'Customer First Approach',

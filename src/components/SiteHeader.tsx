@@ -1,6 +1,6 @@
-import { BRAND, PRIMARY_PHONE, getTelLink, getWhatsAppLink } from '../data/constants'
+import { BRAND, PRIMARY_PHONE, SOCIAL, getTelLink, getWhatsAppLink } from '../data/constants'
 import { BUSINESS_HOURS, isBusinessOpen } from '../utils/businessHours'
-import { PhoneIcon, WhatsAppIcon } from './icons/Icons'
+import { PhoneIcon, WhatsAppIcon, InstagramIcon, FacebookIcon } from './icons/Icons'
 
 const whatsappMessage = 'Hello Yash Ornaments, I would like to inquire about your gold jewellery.'
 
@@ -48,16 +48,34 @@ export function SiteHeader() {
           <div className="ml-auto flex items-center gap-2">
             <a
               href={getTelLink(PRIMARY_PHONE)}
-              className="flex h-9 w-9 items-center justify-center border border-ivory-100/15 text-ivory-100/80 active:scale-95"
+              className="flex h-9 w-9 items-center justify-center border border-ivory-100/15 text-ivory-100/80 transition-all duration-300 hover:border-gold-400 hover:text-gold-400 hover:bg-navy-800/40 active:scale-95"
               aria-label="Call Yash Ornaments"
             >
               <PhoneIcon className="h-4 w-4" />
             </a>
             <a
+              href={SOCIAL.instagram}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex h-9 w-9 items-center justify-center border border-ivory-100/15 text-ivory-100/80 transition-all duration-300 hover:border-gold-400 hover:text-gold-400 hover:bg-navy-800/40 active:scale-95"
+              aria-label="Follow Yash Ornaments on Instagram"
+            >
+              <InstagramIcon className="h-4 w-4" />
+            </a>
+            <a
+              href={SOCIAL.facebook}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex h-9 w-9 items-center justify-center border border-ivory-100/15 text-ivory-100/80 transition-all duration-300 hover:border-gold-400 hover:text-gold-400 hover:bg-navy-800/40 active:scale-95"
+              aria-label="Follow Yash Ornaments on Facebook"
+            >
+              <FacebookIcon className="h-4 w-4" />
+            </a>
+            <a
               href={getWhatsAppLink(PRIMARY_PHONE, whatsappMessage)}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex h-9 items-center gap-1.5 bg-ivory-50 px-3.5 text-[12px] font-medium text-navy-900 active:scale-95"
+              className="flex h-9 items-center gap-1.5 bg-ivory-50 px-3.5 text-[12px] font-semibold text-navy-900 transition-all duration-300 hover:bg-gold-400 hover:text-navy-950 active:scale-95"
             >
               <WhatsAppIcon className="h-3.5 w-3.5 text-[#25D366]" />
               WhatsApp

@@ -4,7 +4,6 @@ import {
   getTelLink,
   getWhatsAppLink,
 } from '../../data/constants'
-import { HERO_IMAGE } from '../../data/products'
 import { SiteHeader } from '../SiteHeader'
 import { PhoneIcon, WhatsAppIcon } from '../icons/Icons'
 
@@ -16,14 +15,16 @@ export function Hero() {
     <section id="home" className="relative bg-ivory-50">
       <SiteHeader />
 
-      {/* Editorial hero image */}
+      {/* Editorial hero video */}
       <div className="relative mx-4 mt-4 overflow-hidden sm:mx-8 sm:mt-5">
         <div className="relative aspect-[4/5] max-h-[62vh] w-full sm:aspect-[16/10] sm:max-h-[520px]">
-          <img
-            src={HERO_IMAGE}
-            alt="Yash Ornaments premium gold jewellery"
+          <video
+            src="/hero-video.mp4"
+            autoPlay
+            muted
+            loop
+            playsInline
             className="h-full w-full object-cover object-center"
-            fetchPriority="high"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-navy-900/75 via-navy-900/15 to-transparent" />
           <div className="absolute inset-x-0 bottom-0 p-6 sm:p-10">
